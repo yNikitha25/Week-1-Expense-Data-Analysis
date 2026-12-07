@@ -1,0 +1,19 @@
+expense_id,date,category,description,amount
+E001,2026-01-03,Food,Groceries,54.20
+E002,2026-01-04,Transport,Bus pass,25.00
+E003,2026-01-05,Utilities,Electricity,68.45
+E004,2026-01-06,Food,Coffee,6.50
+E005,2026-01-07,Entertainment,Movie ticket,14.00
+E006,2026-01-08,Transport,Rideshare,18.75
+E007,2026-01-09,Food,Groceries,54.20
+E008,2026-01-10,Utilities,Internet,49.99
+E009,2026-01-11,Health,Pharmacy,12.30
+E010,2026-01-12,Food,Lunch,15.80
+E011,2026-01-13,Entertainment,Concert,42.00
+E012,2026-01-14,Transport,Train ticket,8.25
+E013,2026-01-15,Food,Fresh produce,
+E014,,Utilities,Water bill,31.60
+E015,2026-01-16,,Household supplies,22.40
+E016,2026-01-17, Health ,First aid kit,9.90
+E001,2026-01-03,Food,Groceries,54.20
+E018,2026-01-19,Food,Refund,-5.00
